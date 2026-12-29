@@ -1,0 +1,11 @@
+{
+  "name": "helprange",
+  "version": "1.0.0",
+  "description": "Share documents as tracked links, set up data rooms and see who read which page.",
+  "mcpServers": {
+    "helprange": {
+      "httpUrl": "https://www.helprange.com/mcp"
+    }
+  },
+  "contextFileName": "GEMINI.md"
+}

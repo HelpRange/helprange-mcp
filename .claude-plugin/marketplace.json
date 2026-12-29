@@ -1,0 +1,12 @@
+{
+  "name": "helprange",
+  "description": "HelpRange plugin: tracked document links and data rooms.",
+  "owner": { "name": "HelpRange", "email": "hello@helprange.com" },
+  "plugins": [
+    {
+      "name": "helprange",
+      "source": "./",
+      "description": "Share documents as tracked links, set up data rooms and see who read which page, from your AI assistant."
+    }
+  ]
+}
