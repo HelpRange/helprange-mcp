@@ -1,0 +1,16 @@
+{
+  "name": "helprange",
+  "displayName": "HelpRange",
+  "version": "1.0.2",
+  "description": "Share documents as tracked links, set up data rooms and see who read which page, from your AI assistant.",
+  "author": { "name": "HelpRange", "email": "hello@helprange.com", "url": "https://www.helprange.com" },
+  "homepage": "https://www.helprange.com/mcp-server",
+  "repository": "https://github.com/HelpRange/helprange-mcp",
+  "privacyPolicyUrl": "https://www.helprange.com/gdpr",
+  "documentationUrl": "https://www.helprange.com/mcp-server",
+  "supportUrl": "https://www.helprange.com/faq",
+  "termsOfServiceUrl": "https://www.helprange.com/terms",
+  "icon": "./.claude-plugin/icon.png",
+  "license": "MIT",
+  "keywords": ["data-room", "document-sharing", "document-tracking", "due-diligence", "mcp"]
+}
