@@ -1,7 +1,7 @@
 {
   "name": "helprange",
   "displayName": "HelpRange",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Share documents as tracked links, set up data rooms and see who read which page, from your AI assistant.",
   "author": { "name": "HelpRange", "email": "hello@helprange.com", "url": "https://www.helprange.com" },
   "homepage": "https://www.helprange.com/mcp-server",

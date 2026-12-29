@@ -50,12 +50,14 @@ The first time, your browser opens HelpRange: sign in and allow access. For serv
 | Path | What it does |
 |---|---|
 | `skills/share-and-track` | Shares a document with a watermark or an end date, then reports who read it |
-| `skills/deal-data-room` | Sets up a data room, invites guests after you confirm, follows their questions |
+| `skills/deal-data-room` | Sets up a data room, invites the guests you name, follows their questions |
 | `.mcp.json`, `gemini-extension.json` | Connection to `https://www.helprange.com/mcp` |
 
 ## Access and data
 
 The assistant works with the rights of the person who signed in and sees only that account. What it reads goes to the AI provider you use, so check their terms before you ask about confidential documents. You can disconnect it at any time in HelpRange under Integrations.
+
+Some tools act at once. Inviting a guest, sending a document for e-signature, reminding signers and cancelling a signature request can send e-mails right away, and adding documents to a data room can notify its guests. The skills tell the assistant to ask you before it invites guests, removes something or changes a room, but the server itself does not wait for a second confirmation. Keep your client's approval prompts on for tools marked destructive.
 
 Works on every plan. Free covers documents and share links within its limits; data rooms and the other tools need the trial, a Deal Room Pass or a paid plan ([prices](https://www.helprange.com/pricing)).
 
