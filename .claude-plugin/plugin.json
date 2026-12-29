@@ -6,6 +6,8 @@
   "author": { "name": "HelpRange", "email": "hello@helprange.com", "url": "https://www.helprange.com" },
   "homepage": "https://www.helprange.com/mcp-server",
   "repository": "https://github.com/HelpRange/helprange-mcp",
+  "privacyPolicyUrl": "https://www.helprange.com/gdpr",
+  "icon": "./.claude-plugin/icon.png",
   "license": "MIT",
   "keywords": ["data-room", "document-sharing", "document-tracking", "due-diligence", "mcp"]
 }
