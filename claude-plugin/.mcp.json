@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "helprange": {
+      "type": "http",
+      "url": "https://www.helprange.com/mcp"
+    }
+  }
+}
